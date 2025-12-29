@@ -21,7 +21,7 @@ function Navbar() {
       transition={{ duration: 0.5 }}
     >
       <nav className={`navbar ${scrolled ? "scrolled" : ""}`}>
-        <h1 className="logo">Lumio</h1>
+        <h1 className="logo">Novyrox</h1>
 
         {/* Burger */}
         <div className="burger" onClick={() => setOpen(!open)}>

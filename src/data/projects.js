@@ -1,8 +1,8 @@
 export default [
   {
-    slug: 'Lumio-agency',
-    title: 'Lumio Agency Website',
-    description: 'Corporate website for Lumio.',
+    slug: 'Novyrox-agency',
+    title: 'Novyrox Agency Website',
+    description: 'Corporate website for Novyrox.',
     tech: 'React, Vite',
     link: '',
   },

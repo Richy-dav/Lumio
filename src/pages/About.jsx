@@ -1,14 +1,14 @@
 function About() {
   return (
     <section className="about">
-      <h2>About Lumio</h2>
+      <h2>About Novyrox</h2>
 
       <div className="about-section story">
         <img src="https://i.pinimg.com/736x/5f/a6/8a/5fa68ab872488172eaadbe0b423a6bf9.jpg" alt="Our Story" />
         <div className="about-text">
           <h3>Our Story</h3>
           <p>
-            Founded in 2025, Lumio has quickly established itself as a leading
+            Founded in 2025, Novyrox has quickly established itself as a leading
             digital agency. Our team of passionate designers and developers is
             dedicated to creating stunning websites that not only look great but
             also perform flawlessly.
@@ -20,7 +20,7 @@ function About() {
         <div className="about-text">
           <h3>Mission & Vision</h3>
           <p>
-            Lumio is a digital agency focused on clean design and modern tech. We
+            Novyrox is a digital agency focused on clean design and modern tech. We
             specialize in building frontend websites with seamless API integration
             to help brands thrive online.
           </p>

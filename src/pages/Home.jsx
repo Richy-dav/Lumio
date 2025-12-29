@@ -16,9 +16,9 @@ function Home() {
         <div className="intro-card">
           <img src="https://i.pinimg.com/1200x/5f/f8/ad/5ff8ad128aca4e283cdbc9030b6ae403.jpg" alt="intro" />
           <div className="intro-text">
-            <h2>About Lumio</h2>
+            <h2>About Novyrox</h2>
             <p>
-              Lumio is a digital agency specialized in frontend development
+              Novyrox is a digital agency specialized in frontend development
               and seamless API integration. We craft high-performing and
               modern websites.
             </p>
@@ -55,7 +55,7 @@ function Home() {
       <div className="comments">
         <h2>What Our Clients Say</h2>
         <div className="testimonial">
-          <p>"Lumio transformed our online presence. Their expertise helped us reach new heights."</p>
+          <p>"Novyrox transformed our online presence. Their expertise helped us reach new heights."</p>
           <h4>- Alvera Ontindo -</h4>
         </div>
         <div className="testimonial">
@@ -63,7 +63,7 @@ function Home() {
           <h4>- Max Donchi -</h4>
         </div>
         <div className="testimonial">
-          <p>"Our web app is now faster and user-friendly thanks to Lumio."</p>
+          <p>"Our web app is now faster and user-friendly thanks to Novyrox."</p>
           <h4>- Petson Jordan -</h4>
         </div>
       </div>
